@@ -16,7 +16,6 @@ async function main() {
   console.log("DeScrow deployed to:", address);
   console.log("Platform fee:", await deScrow.platformFeePercent(), "basis points");
 
-  // Verify contract on Etherscan (if API key is provided)
   if (process.env.ETHERSCAN_API_KEY) {
     console.log("Waiting for block confirmations...");
     await deScrow.deploymentTransaction().wait(6);
